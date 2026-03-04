@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "commodity-trend-analytic",
+  "private_key_id": "982eae19a5104e3edaf09e367c19b5013699ed75",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCwsVQduel+61GV\n4m1+LyzVbvbjPBt37R6dPeiTRvaxBF/MGu8SeZr9v6NLVMrmEahhPiEUsxN4VFp2\nyFfjMnDGLXuDrihWgVzX6Rj4G8wcqOKxOrXKLJ07f4ZxG+xyblviiSubaEI4Ouso\neXcSDcMh576pFC5zjORpe6JP2BRM/dWo4EZm+vDyGaM1oMcHvCNtji8m4K//D+UI\nMqiirkaokGegPv2y34G5e4s+sNpRU+rlfVoby+IzhLNzTPUad3N+jKLdFhAp6lY5\nqIHk62V/jFQbXyH8Yc9K3Kl48P9f+YjV6Oq7M9IpWYNioTPyrEHFzRs41Bz3j9OF\n354ZfpNNAgMBAAECggEAA/xH+7CrF+IKcdFM63T4c6sAViFPtE2MrHrOQW4vF9CT\nsZik7luAV7toHUWhGv3oeKMMX3lnlcX/UWEU/GqxmQLDH7YAsmzSEYuwNL55xOa5\nUEqU+aW2eTZX67q3w2ACYhJ6gZOhNL/9eGj++tEFJwFhb1JldtVFfKydfWQQFylz\n8ooHK6tSYefqoqyp6lyjBPLgwsbstqR91cyNhexPeZFespRlYDwkJSijD3/9R3gJ\nwJH9Jw93k8YeqmZccGO0tW0W65db+bH18/vNaOZ/YUWlyUgCcqMvUuAHN5UKS2Fy\n4HfYSWKnFfCG+kR/NhrZ6ZsI0CoNRIPOrvJoj4CdCQKBgQDplJ16n0e8jfGpY6jb\nR9h0hBGKDib9bxQDURNM2oPwhCHrcwrCWH13wpGGhgsI4c18Y8XVpgzEKMY5JFcx\np+CyhsDJfDXJf3XFyUk7slyJBkcpD1n3lBv4eEOpqQTP43CL8VQweNR8QUPqypE7\n8EJMvxBg6GCH3zEHNlZtzuuWCQKBgQDBpudHTujskdLD5yGC4tGmaVpn8CBZqtWR\n6qmKt5zIBxrWaTGkUcOwSweYB04ZOZyljvdsud8LeF/u5Z657DidW2iO7Invdh+Y\nSO4T5cUPg7MKEaP5J/UlIcP5g/CJSvbTFbmdFQ27BsKzmhoESZRAtmRVqeC9Td6G\nkAdY6rvEJQKBgF89a6CuBXAKaHjq29TdTJLlrskd0CQSAJUBn978UkPlfHcmZ0Kr\nFi2YtgGl8iXi/Ag2Hlpo5FevUHPIL41dqC7i5wTAkqXgRMMquaOPrE9qseU6DzL1\nvxnm35/z/LRPRnqpIezJt8oaSnkXs3Q/GKl2VlVNKt770F/idgc8Ea8RAoGBAJsZ\nnJ+GWhQv70ksc7CrDhNkyh35O0/V/dwywLvzt8SVvC8CbdoYCs3GKjzfjPOzKv2G\n9jDE5hn/vYZPrsNmqSmPLr1aQlfimgeUUerp2t1END/aRSSnlja5Rocv35V2zx3d\nhp6DYE3takADKtdIP09dRhs+RlwYZCQOc3QJ/X1pAoGALOsKpoMqV8+HlUkbtZM0\nNVXxMbX97rPCf+8GHMcp0nift6Qd8GTx4O1mQ9Gz95HaIj/91X0ksydMc7JiMQzy\nHh0+dAHurSXzUMiXphVIzgNVSoBiLMQ5r678fXaMz8+Vvw8vyYCVvlE6xgjbvKxB\nw6bMAnu0F7q/vHt3819th9s=\n-----END PRIVATE KEY-----\n",
+  "client_email": "commodity-trends@commodity-trend-analytic.iam.gserviceaccount.com",
+  "client_id": "113155052020103229429",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/commodity-trends%40commodity-trend-analytic.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
